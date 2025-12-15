@@ -1,0 +1,849 @@
+#list.append()
+# 1. 
+my_list = [10, 20]
+my_list.append(30)
+print(f"1. Basic Append: {my_list}")
+
+# 2. 
+names = ['Alice']
+names.append('Bob')
+print(f"2. String Append: {names}")
+
+# 3. 
+booleans = [True]
+booleans.append(False)
+print(f"3. Boolean Append: {booleans}")
+
+# 4. 
+items = ['A', 'B']
+items.append(5)
+print(f"4. Mixed Types: {items}")
+
+# 5.
+empty = []
+empty.append('Start')
+print(f"5. Starting from Empty: {empty}")
+
+# 6. 
+data = [1, 2]
+data.append(None)
+print(f"6. Special Value (None): {data}")
+
+# 7.
+nested = [1, 2]
+nested.append([3, 4])
+print(f"7. Appending a List: {nested}")
+
+# 8.
+points = [2]
+points.append((5, 10))
+print(f"8. Appending a Tuple: {points}")
+
+# 9. 
+settings = [1]
+settings.append({'key': 'value'})
+print(f"9. Appending a Dictionary: {settings}")
+
+# 10. 
+text = ['a']
+text.append('b' + 'c')
+print(f"10. Expression Result ('bc'): {text}")
+
+# 11.
+results = []
+results.append(len(results)) # len(results) is 0
+print(f"11. Function Call (len()): {results}")
+
+# 12.
+nums = [1]
+new_item = 2
+nums.append(new_item)
+print(f"12. Variable Append: {nums}")
+
+# 13.  
+matrix = [[1]]
+row = [2, 3]
+matrix.append(row)
+print(f"13. Building a Matrix: {matrix}")
+
+# 14.
+chars = []
+chars.append('M'.lower())
+print(f"14. Method Call ('M'.lower()): {chars}")
+
+# 15.
+float_list = [1.5]
+float_list.append(2.7)
+print(f"15. Float Append: {float_list}")
+
+#list.clear()
+# 1.
+my_list = [10, 20, 30, 40]
+my_list.clear()
+print(f"1. Clear Integers: {my_list}")
+
+# 2.
+names = ['Alice', 'Bob', 'Charlie']
+names.clear()
+print(f"2. Clear Strings: {names}")
+
+# 3.
+mixed_items = [True, 'Hello', 42, None]
+mixed_items.clear()
+print(f"3. Clear Mixed Types: {mixed_items}")
+
+# 4.
+matrix = [[1, 2], [3, 4], [5, 6]]
+matrix.clear()
+print(f"4. Clear Nested Lists: {matrix}")
+
+# 5.
+points = [(1, 1), (2, 4), (3, 9)]
+points.clear()
+print(f"5. Clear Tuples: {points}")
+
+# 6. 
+settings = [{'id': 1}, {'id': 2}]
+settings.clear()
+print(f"6. Clear Dictionaries: {settings}")
+
+# 7.
+booleans = [True, False, True, True]
+booleans.clear()
+print(f"7. Clear Booleans: {booleans}")
+
+# 8. 
+float_values = [3.14, 1.618, 0.5]
+float_values.clear()
+print(f"8. Clear Floats: {float_values}")
+
+# 9. 
+temp_data = [0, -5, 12, -1]
+temp_data.clear()
+print(f"9. Clear Zero/Negatives: {temp_data}")
+
+# 10. 
+duplicates = ['a', 'b', 'a', 'c', 'b']
+duplicates.clear()
+print(f"10. Clear Duplicates: {duplicates}")
+
+# 11.
+range_list = list(range(5)) # [0, 1, 2, 3, 4]
+range_list.clear()
+print(f"11. Clear from range: {range_list}")
+
+# 12. 
+single_item = ['OnlyOne']
+single_item.clear()
+print(f"12. Clear Single Item: {single_item}")
+
+# 13. 
+squares = [x**2 for x in range(3)] # [0, 1, 4]
+squares.clear()
+print(f"13. Clear List Comprehension: {squares}")
+
+# 14.
+original = [100, 200]
+list_copy = original.copy()
+list_copy.clear()
+print(f"14. Clear a Copy: {list_copy}")
+
+# 15. 
+already_empty = []
+already_empty.clear()
+print(f"15. Clear Already Empty: {already_empty}")
+
+#list.copy()
+# 1.
+original = [1, 2, 3]
+copied = original.copy()
+print(f"1. Basic Copy: {copied}")
+
+# 2.
+strings = ['a', 'b', 'c']
+strings_copy = strings.copy()
+print(f"2. String List Copy: {strings_copy}")
+
+# 3.
+booleans = [True, False, True]
+booleans_copy = booleans.copy()
+print(f"3. Boolean List Copy: {booleans_copy}")
+
+# 4.
+mixed = [1, 'two', 3.0, False]
+mixed_copy = mixed.copy()
+print(f"4. Mixed Types Copy: {mixed_copy}")
+
+# 5.
+empty = []
+empty_copy = empty.copy()
+print(f"5. Empty List Copy: {empty_copy}")
+
+# 6.
+nested = [[1, 2], [3, 4]]
+nested_copy = nested.copy()
+print(f"6. Nested List Copy: {nested_copy}")
+
+# 7.
+tuples = [(1, 2), (3, 4)]
+tuples_copy = tuples.copy()
+print(f"7. Tuple List Copy: {tuples_copy}")
+
+# 8.
+dicts = [{'a': 1}, {'b': 2}]
+dicts_copy = dicts.copy()
+print(f"8. Dictionary List Copy: {dicts_copy}")
+
+# 9.
+expressions = [x * 2 for x in range(3)]
+expressions_copy = expressions.copy()
+print(f"9. Expression List Copy: {expressions_copy}")
+
+# 10.
+functions = [len, str, int]
+functions_copy = functions.copy()
+print(f"10. Function List Copy: {functions_copy}")
+
+# 11.
+original_nums = [10, 20, 30]
+nums_copy = original_nums.copy()
+print(f"11. Numeric List Copy: {nums_copy}")
+
+# 12.
+char_list = ['x', 'y', 'z']
+char_list_copy = char_list.copy()
+print(f"12. Character List Copy: {char_list_copy}")
+
+# 13.
+matrix = [[1, 2], [3, 4]]
+matrix_copy = matrix.copy()
+print(f"13. Matrix List Copy: {matrix_copy}")
+
+# 14.
+float_list = [1.1, 2.2, 3.3]
+float_list_copy = float_list.copy()
+print(f"14. Float List Copy: {float_list_copy}")
+
+# 15.
+original_empty = []
+empty_list_copy = original_empty.copy()
+print(f"15. Another Empty List Copy: {empty_list_copy}")
+
+#list.count()
+# 1.
+numbers = [1, 2, 2, 3, 2]
+count_2 = numbers.count(2)
+print(f"1. Count of 2: {count_2}")
+
+# 2.
+words = ['apple', 'banana', 'apple', 'orange']
+count_apple = words.count('apple')
+print(f"2. Count of 'apple': {count_apple}")
+
+# 3.
+booleans = [True, False, True, True]
+count_true = booleans.count(True)
+print(f"3. Count of True: {count_true}")
+
+# 4.
+mixed = [1, '1', 1, None, '1']
+count_str1 = mixed.count('1')
+print(f"4. Count of '1': {count_str1}")
+
+# 5.
+empty = []
+count_empty = empty.count(0)
+print(f"5. Count in Empty List: {count_empty}")
+
+# 6.
+nested = [[1], [2], [1]]
+count_list1 = nested.count([1])
+print(f"6. Count of [1]: {count_list1}")
+
+# 7.
+booleans2 = [False, False, True]
+count_false = booleans2.count(False)
+print(f"7. Count of False: {count_false}")
+
+# 8.
+floats = [1.0, 2.0, 1.0, 3.0]
+count_1_0 = floats.count(1.0)
+print(f"8. Count of 1.0: {count_1_0}")
+
+# 9.
+negatives = [-1, -2, -1, 0]
+count_neg1 = negatives.count(-1)
+print(f"9. Count of -1: {count_neg1}")
+
+# 10.
+duplicates = ['a', 'b', 'a', 'c', 'b']
+count_b = duplicates.count('b')
+print(f"10. Count of 'b': {count_b}")
+
+# 11.
+range_list = list(range(5)) + [2, 3]
+count_3 = range_list.count(3)
+print(f"11. Count of 3: {count_3}")
+
+# 12.
+single_item = ['OnlyOne']
+count_onlyone = single_item.count('OnlyOne')
+print(f"12. Count of 'OnlyOne': {count_onlyone}")
+
+# 13.
+squares = [0, 1, 4, 1, 0]
+count_1 = squares.count(1)
+print(f"13. Count of 1: {count_1}")
+
+# 14.
+original = [100, 200, 100, 300]
+count_100 = original.count(100)
+print(f"14. Count of 100: {count_100}")
+
+# 15.
+already_empty = []
+count_any = already_empty.count('anything')
+print(f"15. Count in Already Empty: {count_any}")
+
+# list.extend()
+# 1. 
+list_a = [1, 2, 3]
+list_b = [4, 5]
+list_a.extend(list_b)
+print(f"1. {list_a}")
+
+# 2. 
+colors = ['red', 'green']
+more_colors = ['blue', 'yellow']
+colors.extend(more_colors)
+print(f"2. {colors}")
+
+# 3. 
+data = [10, 20]
+empty_list = []
+data.extend(empty_list)
+print(f"3. {data}")
+
+# 4. 
+empty_start = []
+items = ['apple', 'banana']
+empty_start.extend(items)
+print(f"4. {empty_start}")
+
+# 5. 
+mixed_list = [100, 'A']
+add_mixed = [True, 3.14]
+mixed_list.extend(add_mixed)
+print(f"5. {mixed_list}")
+
+# 6. 
+numbers = [1, 2]
+number_tuple = (3, 4, 5)
+numbers.extend(number_tuple)
+print(f"6. {numbers}")
+
+# 7. 
+letters = ['a', 'b']
+word = 'cd'
+letters.extend(word)
+print(f"7. {letters}")
+
+# 8. 
+matrix = [[1], [2]]
+new_rows = [[3], [4]]
+matrix.extend(new_rows)
+print(f"8. {matrix}")
+
+# 9. 
+initial = [6, 7]
+item_set = {8, 9}
+initial.extend(item_set)
+print(f"9. {initial}")
+
+# 10. 
+base = ['start']
+my_dict = {'key1': 1, 'key2': 2}
+base.extend(my_dict)
+print(f"10. {base}")
+
+# 11. 
+values_list = [10, 20]
+values_list.extend(my_dict.values())
+print(f"11. {values_list}")
+
+# 12. 
+sequence = [10]
+sequence.extend(range(11, 14))
+print(f"12. {sequence}")
+
+# 13. 
+master = [0]
+iterable_var = [50, 60]
+master.extend(iterable_var)
+print(f"13. {master}")
+
+# 14. 
+start_list = ['X']
+end_list = [i for i in range(2)]
+start_list.extend(end_list)
+print(f"14. {start_list}")
+
+# 15. 
+tuple_of_lists = (['z'], ['y', 'x'])
+final_list = ['A']
+final_list.extend(tuple_of_lists)
+print(f"15. {final_list}")
+
+# list.index()
+# 1.
+data = [10, 20, 30, 40]
+index_20 = data.index(20)
+print(f"1. {index_20}")
+
+# 2.
+fruits = ['apple', 'banana', 'cherry']
+index_banana = fruits.index('banana')
+print(f"2. {index_banana}")
+
+# 3.
+scores = [50, 80, 70, 80, 90]
+index_80 = scores.index(80)
+print(f"3. {index_80}")
+
+# 4.
+letters = ['a', 'b', 'c', 'd', 'b']
+index_b_after_2 = letters.index('b', 2)
+print(f"4. {index_b_after_2}")
+
+# 5.
+numbers = [1, 2, 3, 4, 5, 2, 6]
+index_2_slice = numbers.index(2, 3, 6)
+print(f"5. {index_2_slice}")
+
+# 6.
+mixed = [1, 'two', False, 3.0]
+index_false = mixed.index(False)
+print(f"6. {index_false}")
+
+# 7.
+index_float = mixed.index(3.0)
+print(f"7. {index_float}")
+
+# 8.
+special_values = ['X', None, 'Y']
+index_none = special_values.index(None)
+print(f"8. {index_none}")
+
+# 9.
+data_structures = [1, (2, 3), ['list']]
+index_nested_list = data_structures.index(['list'])
+print(f"9. {index_nested_list}")
+
+# 10.
+index_tuple = data_structures.index((2, 3))
+print(f"10. {index_tuple}")
+
+# 11.
+large_list = list(range(100))
+index_99 = large_list.index(99)
+print(f"11. {index_99}")
+
+# 12.
+start_zero = [0, 10, 20]
+index_0 = start_zero.index(0)
+print(f"12. {index_0}")
+
+# 13.
+chars = list('hello world')
+index_w = chars.index('w')
+print(f"13. {index_w}")
+
+# 14.
+find_duplicate = ['a', 'b', 'c', 'a', 'd']
+index_a_late = find_duplicate.index('a', 1)
+print(f"14. {index_a_late}")
+
+# 15.
+type_mismatch = [1, 2, '3']
+index_str_3 = type_mismatch.index('3')
+print(f"15. {index_str_3}")
+
+# list.insert()
+# 1.
+numbers = [2, 3]
+numbers.insert(0, 1)
+print(f"1. {numbers}")
+
+# 2.
+fruits = ['apple', 'banana', 'cherry']
+fruits.insert(1, 'orange')
+print(f"2. {fruits}")
+
+# 3.
+data = [10, 20]
+data.insert(2, 30)
+print(f"3. {data}")
+
+# 4.
+mixed = ['A', 'C']
+mixed.insert(1, 5.5)
+print(f"4. {mixed}")
+
+# 5.
+codes = [100, 300]
+codes.insert(1, 'ERROR')
+print(f"5. {codes}")
+
+# 6.
+container = [1, 3]
+new_item = [2.1, 2.2]
+container.insert(1, new_item)
+print(f"6. {container}")
+
+# 7.
+config_list = [True, False]
+config_list.insert(1, {'setting': 'on'})
+print(f"7. {config_list}")
+
+# 8.
+points = [0]
+points.insert(0, (1, 2))
+print(f"8. {points}")
+
+# 9.
+chars = ['a', 'b', 'd']
+chars.insert(-1, 'c')
+print(f"9. {chars}")
+
+# 10.
+large_index_list = [10, 20]
+large_index_list.insert(99, 30)
+print(f"10. {large_index_list}")
+
+# 11.
+large_neg_list = ['Y', 'Z']
+large_neg_list.insert(-99, 'X')
+print(f"11. {large_neg_list}")
+
+# 12.
+calc_list = [5, 10]
+calc_list.insert(1, 5 * 1.5)
+print(f"12. {calc_list}")
+
+# 13.
+empty_list = []
+empty_list.insert(0, 'Hello')
+print(f"13. {empty_list}")
+
+# 14. 
+none_list = [1, 3]
+none_list.insert(1, None)
+print(f"14. {none_list}")
+
+# 15. 
+comp_list = ['start']
+comp_list.insert(0, [x for x in range(2)])
+print(f"15. {comp_list}")
+
+#list.pop()
+# 1.
+data = [10, 20, 30, 40]
+removed_item_1 = data.pop()
+print(f"1. {data} (Removed: {removed_item_1})")
+
+#2.
+fruits = ['apple', 'banana', 'cherry']
+removed_item_2 = fruits.pop(0)
+print(f"2. {fruits} (Removed: {removed_item_2})")
+
+#3.
+mixed = ['A', 'B', 'C', 'D']
+removed_item_3 = mixed.pop(1)
+print(f"3. {mixed} (Removed: {removed_item_3})")
+
+#4.
+numbers = [1, 2, 3]
+removed_item_4 = numbers.pop(-1)
+print(f"4. {numbers} (Removed: {removed_item_4})")
+
+#5.
+chars = ['X', 'Y', 'Z', 'W']
+removed_item_5 = chars.pop(-2)
+print(f"5. {chars} (Removed: {removed_item_5})")
+
+#6.
+nested = [1, 2, ['a', 3], 4]
+removed_item_6 = nested.pop(2)
+print(f"6. {nested} (Removed: {removed_item_6})")
+
+#7.
+config = [{'id': 1}, {'id': 2}]
+removed_item_7 = config.pop(0)
+print(f"7. {config} (Removed: {removed_item_7})")
+
+#8.
+bools = [True, False, True]
+removed_item_8 = bools.pop(1)
+print(f"8. {bools} (Removed: {removed_item_8})")
+
+#9.
+small_list = [100, 200]
+removed_item_9 = small_list.pop()
+print(f"9. {small_list} (Removed: {removed_item_9})")
+
+#10.
+removed_item_10 = small_list.pop()
+print(f"10. {small_list} (Removed: {removed_item_10})")
+
+#11.
+long_list = list(range(1, 5))
+removed_item_11 = long_list.pop(0)
+print(f"11. {long_list} (Removed: {removed_item_11})")
+
+#12.
+removed_item_12 = long_list.pop()
+print(f"12. {long_list} (Removed: {removed_item_12})")
+
+#13.
+values = [5.5, 6.6, 7.7]
+removed_item_13 = values.pop(1)
+print(f"13. {values} (Removed: {removed_item_13})")
+
+#14.
+words = ['one', 'two', 'three']
+removed_item_14 = words.pop(2)
+print(f"14. {words} (Removed: {removed_item_14})")
+
+#15.
+special_items = ['start', None, 'end']
+removed_item_15 = special_items.pop(1)
+print(f"15. {special_items} (Removed: {removed_item_15})")
+
+#list.remove()
+# 1.
+data = [1, 2, 3, 2, 4]
+data.remove(2)
+print(f"1. {data}")
+
+# 2.
+fruits = ['apple', 'banana', 'cherry', 'banana']
+fruits.remove('banana')
+print(f"2. {fruits}")
+
+# 3.
+mixed = [True, False, True]
+mixed.remove(False)
+print(f"3. {mixed}")
+
+# 4.
+numbers = [10, 20, 30, 20]
+numbers.remove(20)
+print(f"4. {numbers}")
+
+# 5.
+chars = ['A', 'B', 'C', 'B']
+chars.remove('B')
+print(f"5. {chars}")
+
+# 6.
+nested = [[1], [2], [1]]
+nested.remove([1])
+print(f"6. {nested}")
+
+# 7.
+config = [{'id': 1}, {'id': 2}, {'id': 1}]
+config.remove({'id': 1})
+print(f"7. {config}")
+
+# 8.
+bools = [True, False, True]
+bools.remove(True)
+print(f"8. {bools}")
+
+# 9.
+small_list = [100, 200, 100]
+small_list.remove(100)
+print(f"9. {small_list}")
+
+# 10.
+words = ['one', 'two', 'three', 'two']
+words.remove('two')
+print(f"10. {words}")
+
+# 11.
+long_list = list(range(5)) + [2]
+long_list.remove(2)
+print(f"11. {long_list}")
+
+# 12.
+values = [5.5, 6.6, 5.5]
+values.remove(5.5)
+print(f"12. {values}")
+
+# 13.
+zero_list = [1, 0, -1, 0]
+zero_list.remove(0)
+print(f"13. {zero_list}")
+
+# 14.
+none_list = ['A', None, 'B', None]
+none_list.remove(None)
+print(f"14. {none_list}")
+
+# 15.
+tuples_list = [(1, 2), (3, 4), (1, 2)]
+tuples_list.remove((1, 2))
+print(f"15. {tuples_list}")
+
+#list.reverse()
+# 1.
+data = [1, 2, 3, 4, 5]
+data.reverse()
+print(f"1. {data}")
+
+# 2.
+fruits = ['apple', 'banana', 'cherry']
+fruits.reverse()
+print(f"2. {fruits}")
+
+# 3.
+mixed = ['A', 1, True, 3.14]
+mixed.reverse()
+print(f"3. {mixed}")
+
+# 4.
+numbers = [10, 20]
+numbers.reverse()
+print(f"4. {numbers}")
+
+# 5.
+chars = list('python')
+chars.reverse()
+print(f"5. {chars}")
+
+# 6.
+nested = [[1, 2], [3, 4], [5, 6]]
+nested.reverse()
+print(f"6. {nested}")
+
+# 7.
+config = [{'id': 1}, {'id': 2}, {'id': 3}]
+config.reverse()
+print(f"7. {config}")
+
+# 8.
+bools = [True, False, True, False]
+bools.reverse()
+print(f"8. {bools}")
+
+# 9.
+small_list = [100]
+small_list.reverse()
+print(f"9. {small_list}")
+
+# 10.
+words = ['one', 'two', 'three', 'four']
+words.reverse()
+print(f"10. {words}")
+
+# 11.
+long_list = list(range(10, 50, 10))
+long_list.reverse()
+print(f"11. {long_list}")
+
+# 12.
+values = [5.5, 6.6, 7.7]
+values.reverse()
+print(f"12. {values}")
+
+# 13.
+zero_list = [1, 0, -1]
+zero_list.reverse()
+print(f"13. {zero_list}")
+
+# 14.
+none_list = ['A', None, 'B', None]
+none_list.reverse()
+print(f"14. {none_list}")
+
+# 15.
+tuples_list = [(1, 2), (3, 4), (5, 6)]
+tuples_list.reverse()
+print(f"15. {tuples_list}")
+
+#list.sort()
+# 1.
+data = [5, 1, 4, 2, 3]
+data.sort()
+print(f"1. {data}")
+
+# 2.
+fruits = ['cherry', 'banana', 'apple']
+fruits.sort()
+print(f"2. {fruits}")
+
+# 3.
+numbers = [10, 50, 20, 40, 30]
+numbers.sort(reverse=True)
+print(f"3. {numbers}")
+
+# 4.
+negatives = [5, -1, 0, -5, 1]
+negatives.sort()
+print(f"4. {negatives}")
+
+# 5.
+floats = [3.14, 1.618, 2.718]
+floats.sort()
+print(f"5. {floats}")
+
+# 6.
+names = ['Zoe', 'alex', 'Bob']
+names.sort(key=str.lower)
+print(f"6. {names}")
+
+# 7.
+words = ['cat', 'elephant', 'dog']
+words.sort(key=len)
+print(f"7. {words}")
+
+# 8.
+chars = list('edcba')
+chars.sort()
+print(f"8. {chars}")
+
+# 9.
+duplicates = [5, 2, 8, 2, 5]
+duplicates.sort()
+print(f"9. {duplicates}")
+
+# 10.
+animals = ['Lion', 'Tiger', 'Bear']
+animals.sort(reverse=True)
+print(f"10. {animals}")
+
+# 11.
+sequence = list(range(5, 0, -1))
+sequence.sort()
+print(f"11. {sequence}")
+
+# 12.
+long_words = ['one', 'four', 'two', 'three']
+long_words.sort(key=len, reverse=True)
+print(f"12. {long_words}")
+
+# 13.
+dynamic_list = [5, 2]
+dynamic_list.append(8)
+dynamic_list.sort()
+print(f"13. {dynamic_list}")
+
+# 14.
+sorted_data = [1, 2, 3]
+sorted_data.sort()
+print(f"14. {sorted_data}")
+
+# 15.
+nested_lists = [[3, 1], [1, 5], [2, 10]]
+nested_lists.sort()
+print(f"15. {nested_lists}")
